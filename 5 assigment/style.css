@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding:0;
+}
+th{
+    border: 2px solid rgb(235, 230, 230);
+}
+td{
+    border: 1px solid rgb(185, 172, 172);
+}
+body{
+    background-color: black;color: rgb(250, 248, 245);
+}.va{
+    display: flex;
+justify-content: center;
+margin-top:250px;   
+}
+.nn{
+    background-color: aqua;
+}
+.bb{
+    background-color: orangered;
+}
+.bbg{
+    background-color: white;color: black    ;
+}
+.pp{
+    background-color: brown;
+}
+td:hover{
+      background-color: white;color:black;
+    
+}
+button{
+    background-color: brown;color: white;
+    border: 1px;
+    border-radius: 2px;
+    text-align: center  ;
+}
